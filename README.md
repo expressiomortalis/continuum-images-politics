@@ -85,8 +85,6 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | POL-1570-1.webp | The meeting in The Hague, 1899 | [Imperial War Museums, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:The_First_International_Peace_Conference,_the_Hague,_May_-_June_1899_HU67224.jpg) |
 | POL-1575-1.webp | Julia Lathrop | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Portrait_of_Julia_Lathrop.jpg) |
 | POL-1600-1.webp | Some of the first women in parliament, 1907 | [Ministry for Foreign Affairs of Finland, Wikimedia Commons, free use with credit](https://commons.wikimedia.org/wiki/File:Women_in_Finnish_Parliament_(1907).jpg) |
-| POL-1630-1.webp | Sun Yat-sen | [上海波尔照相馆, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:孙中山肖像.jpg) |
-| POL-1630-2.webp | A poster for the new republic | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Chinese_republic_forever.jpg) |
 | POL-1645-1.webp | The assembly in Querétaro, 1917 | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Congreso_Constituyente_de_1917.jpg) |
 | POL-1645-2.webp | Venustiano Carranza | [Harris & Ewing, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Portrait_of_Venustiano_Carranza_(cropped)(b).jpg) |
 | POL-1650-1.webp | Albert Thomas, the first director | [George Grantham Bain Collection, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Albert_Thomas_02.jpg) |
@@ -172,8 +170,6 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | POL-2305-1.webp | The New Zealand group at a UN meeting on Indigenous peoples | [Broddi Sigurðarson, Wikimedia Commons, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:NZ_delegation_UN_Forum_on_Indigenous_Issues.jpg) |
 | POL-2310-1.webp | The Intag valley in Ecuador, near the protected cloud forest | [Arabsalam, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rio_Intag_Ecuador_978.jpg) |
 | POL-2312-1.webp | The parliament in Kigali | [Emmanuelkwizera, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:An_aerial_view_of_new_look_of_Rwanda_Parliament_Building_in_Kimihurura,_Kigali_on_May_16,_2019._Emmanuel_Kwizera.jpg) |
-| POL-2315-1.webp | A protest in Tunisia, January 2011 | [cjb, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Tunisian_Revolution_Protest.jpg) |
-| POL-2315-2.webp | Cairo on the day the ruler of Egypt fell, 11 February 2011 | [Jonathan Rashad, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Tahrir_Square_on_February11.png) |
 | POL-2320-1.webp | Leaders at the Paris meeting, 2015 | [Presidencia de la República Mexicana, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:COP21_participants_-_30_Nov_2015_(23430273715).jpg) |
 | POL-2320-2.webp | The Eiffel Tower during the meeting | [Yann Caradec, Wikimedia Commons, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:-1heart1tree_-_Tour_Eiffel_à_-Paris_-_Eiffel_Tower_-_COP_21_(22779585433).jpg) |
 | POL-2330-1.webp | Posters of both sides in London, June 2016 | [Philip Stevens, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Vote_Leave_and_Vote_Remain_posters_in_Pimlico,_June_2016.jpg) |
